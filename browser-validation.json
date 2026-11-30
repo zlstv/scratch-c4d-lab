@@ -1,0 +1,19 @@
+{
+  "initialCards": 10,
+  "physicsCards": 3,
+  "combinedSearch": 1,
+  "emptyVisible": true,
+  "resetCards": 10,
+  "buildTitle": "把两条证据链分别搭出来",
+  "arrowSelected": "03运行检验",
+  "homeSelected": "01观察效果",
+  "studentLink": "projects/student/pi-double-evidence.sb3",
+  "teacherCollapsed": true,
+  "desktopOverflow": false,
+  "mobileOverflow": false,
+  "mobileMenuOpen": true,
+  "mobileLessonOverflow": false,
+  "imageFailures": 0,
+  "notFound": true,
+  "errors": []
+}

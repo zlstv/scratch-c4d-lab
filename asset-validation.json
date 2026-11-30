@@ -1,0 +1,547 @@
+{
+  "status": "pass",
+  "method": "PNG dimension/alpha and GIF frame inspection; generated illustrations visually reviewed in covers",
+  "cases": [
+    {
+      "slug": "accessible-routing",
+      "objects": [
+        {
+          "file": "object-0.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.577,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-1.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.549,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-2.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.421,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-3.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.734,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "gifFrames": 8
+    },
+    {
+      "slug": "campus-carbon",
+      "objects": [
+        {
+          "file": "object-0.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.139,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-1.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.185,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-2.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.186,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-3.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.279,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "gifFrames": 8
+    },
+    {
+      "slug": "flood-risk-map",
+      "objects": [
+        {
+          "file": "object-0.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.58,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-1.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.603,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-2.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.529,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-3.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.51,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "gifFrames": 8
+    },
+    {
+      "slug": "microgrid-dispatch",
+      "objects": [
+        {
+          "file": "object-0.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.574,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-1.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.64,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-2.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.622,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-3.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.674,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "gifFrames": 8
+    },
+    {
+      "slug": "pi-double-evidence",
+      "objects": [
+        {
+          "file": "object-0.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.549,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-1.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.583,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-2.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.486,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-3.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.485,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "gifFrames": 8
+    },
+    {
+      "slug": "projectile-rescue",
+      "objects": [
+        {
+          "file": "object-0.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.618,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-1.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.61,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-2.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.578,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-3.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.725,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "gifFrames": 8
+    },
+    {
+      "slug": "shop-cashflow",
+      "objects": [
+        {
+          "file": "object-0.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.413,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-1.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.528,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-2.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.575,
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "note": "Rechecked after image_gen cleanup of disconnected fragment"
+        },
+        {
+          "file": "object-3.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.453,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "gifFrames": 8
+    },
+    {
+      "slug": "sir-policy-lab",
+      "objects": [
+        {
+          "file": "object-0.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.494,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-1.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.537,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-2.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.504,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-3.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.635,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "gifFrames": 8
+    },
+    {
+      "slug": "sorting-logistics",
+      "objects": [
+        {
+          "file": "object-0.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.573,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-1.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.619,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-2.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.499,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-3.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.525,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "gifFrames": 8
+    },
+    {
+      "slug": "sound-synth",
+      "objects": [
+        {
+          "file": "object-0.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.678,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-1.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.599,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-2.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.462,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "file": "object-3.png",
+          "size": [
+            400,
+            400
+          ],
+          "fullyTransparentFraction": 0.503,
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "gifFrames": 8
+    }
+  ]
+}

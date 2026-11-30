@@ -1,0 +1,497 @@
+{
+  "status": "passed",
+  "project": "student/pi-double-evidence.sb3",
+  "method": "Actual Scratch VM + Scratch Render in Chromium; green flag and real pointer click through player IO. All 40 student apparatus tasks checked for rendered bounds, monitor separation, and zero model outputs.",
+  "state": {
+    "targets": [
+      {
+        "name": "01 圆盘",
+        "visible": true,
+        "x": 75,
+        "y": -25,
+        "size": 35,
+        "costumes": 8
+      },
+      {
+        "name": "02 卷尺",
+        "visible": true,
+        "x": 175,
+        "y": -25,
+        "size": 35,
+        "costumes": 1
+      },
+      {
+        "name": "03 概率实验盘",
+        "visible": true,
+        "x": 75,
+        "y": -105,
+        "size": 35,
+        "costumes": 1
+      },
+      {
+        "name": "04 多边形片",
+        "visible": true,
+        "x": 175,
+        "y": -105,
+        "size": 35,
+        "costumes": 1
+      }
+    ],
+    "outputs": {
+      "概率估计π": 0,
+      "周长估计π": 0,
+      "概率法误差": 0
+    },
+    "threads": 0
+  },
+  "clickedSprite": "02 卷尺",
+  "bubbleText": "TODO：用多边形逼近圆周，计算周长与直径的比。",
+  "restoredPosition": {
+    "x": 175,
+    "y": -25
+  },
+  "clickAudits": [
+    {
+      "slug": "pi-double-evidence",
+      "name": "01 圆盘",
+      "task": "TODO：用画笔画圆，建立半径与直径变量。",
+      "bounds": {
+        "left": -97.5,
+        "right": 91.6953125,
+        "top": -16.5,
+        "bottom": -83.5
+      }
+    },
+    {
+      "slug": "pi-double-evidence",
+      "name": "02 卷尺",
+      "task": "TODO：用多边形逼近圆周，计算周长与直径的比。",
+      "bounds": {
+        "left": -97.5,
+        "right": 93.5,
+        "top": -15.5,
+        "bottom": -82.5
+      }
+    },
+    {
+      "slug": "pi-double-evidence",
+      "name": "03 概率实验盘",
+      "task": "TODO：生成正方形内随机坐标，记录圆内比例。",
+      "bounds": {
+        "left": -95.5,
+        "right": 93.6953125,
+        "top": -9.5,
+        "bottom": -76.5
+      }
+    },
+    {
+      "slug": "pi-double-evidence",
+      "name": "04 多边形片",
+      "task": "TODO：改变边数并记录两种估计误差，比较多次实验。",
+      "bounds": {
+        "left": -96.5,
+        "right": 92.6953125,
+        "top": 3.499999523162842,
+        "bottom": -79.5
+      }
+    },
+    {
+      "slug": "projectile-rescue",
+      "name": "01 发射器",
+      "task": "TODO：读取初速度与角度，拆分水平和竖直速度。",
+      "bounds": {
+        "left": -97.5,
+        "right": 93.5,
+        "top": -19.5,
+        "bottom": -86.5
+      }
+    },
+    {
+      "slug": "projectile-rescue",
+      "name": "02 救援胶囊",
+      "task": "TODO：递增时间，计算胶囊坐标并画出轨迹。",
+      "bounds": {
+        "left": -105.5,
+        "right": 83.6953125,
+        "top": -11.5,
+        "bottom": -78.5
+      }
+    },
+    {
+      "slug": "projectile-rescue",
+      "name": "03 目标垫",
+      "task": "TODO：计算落点与目标距离的误差，保存飞行数据。",
+      "bounds": {
+        "left": -105.5,
+        "right": 85.5,
+        "top": -17.5,
+        "bottom": -84.5
+      }
+    },
+    {
+      "slug": "projectile-rescue",
+      "name": "04 风向标",
+      "task": "TODO：加入恒定水平风加速度，比较两条轨迹。",
+      "bounds": {
+        "left": -98.5,
+        "right": 90.6953125,
+        "top": -16.5,
+        "bottom": -83.5
+      }
+    },
+    {
+      "slug": "sir-policy-lab",
+      "name": "01 校园",
+      "task": "TODO：建立易感、感染、恢复三个状态，检查总人数。",
+      "bounds": {
+        "left": -97.5,
+        "right": 91.6953125,
+        "top": -3.500000476837158,
+        "bottom": -86.5
+      }
+    },
+    {
+      "slug": "sir-policy-lab",
+      "name": "02 居民屋",
+      "task": "TODO：按每步0.25天计算新增感染。",
+      "bounds": {
+        "left": -101.5,
+        "right": 86.943359375,
+        "top": -16.5,
+        "bottom": -83.5
+      }
+    },
+    {
+      "slug": "sir-policy-lab",
+      "name": "03 诊所",
+      "task": "TODO：更新康复状态并记录每天数据，说明模型边界。",
+      "bounds": {
+        "left": -95.5,
+        "right": 93.6953125,
+        "top": 5.499999523162842,
+        "bottom": -77.5
+      }
+    },
+    {
+      "slug": "sir-policy-lab",
+      "name": "04 隔离闸",
+      "task": "TODO：把隔离比例作为可调参数，比较感染峰值。",
+      "bounds": {
+        "left": -97.5,
+        "right": 91.6953125,
+        "top": -15.5,
+        "bottom": -82.5
+      }
+    },
+    {
+      "slug": "campus-carbon",
+      "name": "01 公交",
+      "task": "TODO：在固定100人的条件下计算汽车、公交和步行人数。",
+      "bounds": {
+        "left": -97.5,
+        "right": 93.5,
+        "top": 5.499999523162842,
+        "bottom": -77.5
+      }
+    },
+    {
+      "slug": "campus-carbon",
+      "name": "02 自行车",
+      "task": "TODO：用人数乘教学系数计算通勤排放。本题慢行人数以步行为准。",
+      "bounds": {
+        "left": -96.5,
+        "right": 94.5,
+        "top": 4.499999523162842,
+        "bottom": -78.5
+      }
+    },
+    {
+      "slug": "campus-carbon",
+      "name": "03 树",
+      "task": "TODO：汇总各项排放，与375kg教学基准比较，记录方案。",
+      "bounds": {
+        "left": -95.5,
+        "right": 93.6953125,
+        "top": 3.499999523162842,
+        "bottom": -79.5
+      }
+    },
+    {
+      "slug": "campus-carbon",
+      "name": "04 电表",
+      "task": "TODO：核算用电排放，把交通、用电、餐饮相加。",
+      "bounds": {
+        "left": -99.5,
+        "right": 89.6953125,
+        "top": -10.5,
+        "bottom": -77.5
+      }
+    },
+    {
+      "slug": "microgrid-dispatch",
+      "name": "01 房屋",
+      "task": "TODO：按小时产生家庭负荷数据。",
+      "bounds": {
+        "left": -97.5,
+        "right": 91.6953125,
+        "top": -17.5,
+        "bottom": -84.5
+      }
+    },
+    {
+      "slug": "microgrid-dispatch",
+      "name": "02 太阳能板",
+      "task": "TODO：用日间正弦曲线计算光伏发电，夜间归零。",
+      "bounds": {
+        "left": -109.5,
+        "right": 79.6953125,
+        "top": -12.5,
+        "bottom": -79.5
+      }
+    },
+    {
+      "slug": "microgrid-dispatch",
+      "name": "03 电池",
+      "task": "TODO：限制电池充放电，分别实现自用优先和谷充峰放。",
+      "bounds": {
+        "left": -104.5,
+        "right": 86.5,
+        "top": 4.499999523162842,
+        "bottom": -78.5
+      }
+    },
+    {
+      "slug": "microgrid-dispatch",
+      "name": "04 电塔",
+      "task": "TODO：逐时计算购电及电费，比较24小时结果。",
+      "bounds": {
+        "left": -99.5,
+        "right": 89.6953125,
+        "top": -12.5,
+        "bottom": -79.5
+      }
+    },
+    {
+      "slug": "shop-cashflow",
+      "name": "01 商店",
+      "task": "TODO：分别建立现金、库存、利润与应收款变量。",
+      "bounds": {
+        "left": -97.5,
+        "right": 91.6953125,
+        "top": -12.5,
+        "bottom": -79.5
+      }
+    },
+    {
+      "slug": "shop-cashflow",
+      "name": "02 库存箱",
+      "task": "TODO：每7日检查补货，不能超出可用现金。",
+      "bounds": {
+        "left": -96.5,
+        "right": 86.4814453125,
+        "top": -16.5,
+        "bottom": -83.5
+      }
+    },
+    {
+      "slug": "shop-cashflow",
+      "name": "03 收银台",
+      "task": "TODO：区分现金销售和赊销，3日后回款。",
+      "bounds": {
+        "left": -95.5,
+        "right": 93.6953125,
+        "top": -16.5,
+        "bottom": -83.5
+      }
+    },
+    {
+      "slug": "shop-cashflow",
+      "name": "04 账本",
+      "task": "TODO：画出现金与利润，检验资产与利润关系。",
+      "bounds": {
+        "left": -97.5,
+        "right": 91.6953125,
+        "top": -11.5,
+        "bottom": -78.5
+      }
+    },
+    {
+      "slug": "flood-risk-map",
+      "name": "01 流域山地",
+      "task": "TODO：按15分钟步长计算正弦雨型，并换算径流量。",
+      "bounds": {
+        "left": -97.5,
+        "right": 93.5,
+        "top": -16.5,
+        "bottom": -83.5
+      }
+    },
+    {
+      "slug": "flood-risk-map",
+      "name": "02 房屋",
+      "task": "TODO：累计超警时长，解释给定阈值的作用。",
+      "bounds": {
+        "left": -97.5,
+        "right": 91.6953125,
+        "top": -16.5,
+        "bottom": -83.5
+      }
+    },
+    {
+      "slug": "flood-risk-map",
+      "name": "03 水库坝",
+      "task": "TODO：每步更新蓄水并扣除排水，处理容量上限。",
+      "bounds": {
+        "left": -96.5,
+        "right": 92.6953125,
+        "top": -14.5,
+        "bottom": -81.5
+      }
+    },
+    {
+      "slug": "flood-risk-map",
+      "name": "04 渗透树林",
+      "task": "TODO：扣除入渗后计算地表径流，比较措施效果。",
+      "bounds": {
+        "left": -100.5,
+        "right": 88.6953125,
+        "top": -12.5,
+        "bottom": -79.5
+      }
+    },
+    {
+      "slug": "sorting-logistics",
+      "name": "01 传送带",
+      "task": "TODO：把给定9个重量加入列表并用柱高显示。",
+      "bounds": {
+        "left": -100.5,
+        "right": 82.4814453125,
+        "top": -15.5,
+        "bottom": -82.5
+      }
+    },
+    {
+      "slug": "sorting-logistics",
+      "name": "02 包裹",
+      "task": "TODO：满足条件时交换列表项，并统计交换次数。",
+      "bounds": {
+        "left": -131.5,
+        "right": 57.695316314697266,
+        "top": -16.5,
+        "bottom": -83.5
+      }
+    },
+    {
+      "slug": "sorting-logistics",
+      "name": "03 分拣箱",
+      "task": "TODO：分别用冒泡和选择排序处理同一组数据，检查升序。",
+      "bounds": {
+        "left": -96.5,
+        "right": 94.5,
+        "top": 0.49999940395355225,
+        "bottom": -82.5
+      }
+    },
+    {
+      "slug": "sorting-logistics",
+      "name": "04 秤",
+      "task": "TODO：比较两个元素，统计真实比较次数。",
+      "bounds": {
+        "left": -104.5,
+        "right": 84.6953125,
+        "top": -13.5,
+        "bottom": -80.5
+      }
+    },
+    {
+      "slug": "sound-synth",
+      "name": "01 音叉",
+      "task": "TODO：读取频率A，按时间计算正弦波。",
+      "bounds": {
+        "left": -97.5,
+        "right": 87.033203125,
+        "top": -19.5,
+        "bottom": -86.5
+      }
+    },
+    {
+      "slug": "sound-synth",
+      "name": "02 扬声器",
+      "task": "TODO：加入频率B的正弦波并叠加振幅。本项目不合成声音。",
+      "bounds": {
+        "left": -107.5,
+        "right": 83.5,
+        "top": -2.500000476837158,
+        "bottom": -85.5
+      }
+    },
+    {
+      "slug": "sound-synth",
+      "name": "03 示波器",
+      "task": "TODO：将120点采样入列表，分别绘制短时波形与长时包络。",
+      "bounds": {
+        "left": -95.5,
+        "right": 95.5,
+        "top": 1.4999994039535522,
+        "bottom": -81.5
+      }
+    },
+    {
+      "slug": "sound-synth",
+      "name": "04 波形旋钮",
+      "task": "TODO：改变频率差，比较包络并解释拍频。",
+      "bounds": {
+        "left": -97.5,
+        "right": 91.6953125,
+        "top": -16.5,
+        "bottom": -83.5
+      }
+    },
+    {
+      "slug": "accessible-routing",
+      "name": "01 坡道",
+      "task": "TODO：读取候选路线资料，按距离、时间、坡度权重计算代价。",
+      "bounds": {
+        "left": -97.5,
+        "right": 93.5,
+        "top": 1.4999994039535522,
+        "bottom": -81.5
+      }
+    },
+    {
+      "slug": "accessible-routing",
+      "name": "02 阶梯",
+      "task": "TODO：开启轮椅约束时排除含台阶的路线。",
+      "bounds": {
+        "left": -98.5,
+        "right": 90.6953125,
+        "top": -13.5,
+        "bottom": -80.5
+      }
+    },
+    {
+      "slug": "accessible-routing",
+      "name": "03 公园建筑",
+      "task": "TODO：用给定节点表画三条候选路线。",
+      "bounds": {
+        "left": -95.5,
+        "right": 93.6953125,
+        "top": -9.5,
+        "bottom": -76.5
+      }
+    },
+    {
+      "slug": "accessible-routing",
+      "name": "04 路线标牌",
+      "task": "TODO：比较所有可达候选路线并绘制最佳路径。",
+      "bounds": {
+        "left": -97.5,
+        "right": 91.6953125,
+        "top": -11.5,
+        "bottom": -78.5
+      }
+    }
+  ],
+  "errors": [],
+  "screenshot": "output/playwright/v5-student.png"
+}

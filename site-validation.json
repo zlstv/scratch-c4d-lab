@@ -1,0 +1,279 @@
+{
+  "method": "Real Chromium through an HTTP server mounted at /scratch/, checking all ten lesson resources, downloads and video seeks.",
+  "lessons": [
+    {
+      "slug": "pi-double-evidence",
+      "images": "pass",
+      "resources": 11,
+      "download": "pass",
+      "worksheet": "pass",
+      "video": {
+        "duration": 24.523367,
+        "width": 1440,
+        "height": 900,
+        "times": [
+          {
+            "requested": 1,
+            "actual": 1
+          },
+          {
+            "requested": 12.2616835,
+            "actual": 12.261683
+          },
+          {
+            "requested": 24.223367,
+            "actual": 24.223367
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "slug": "projectile-rescue",
+      "images": "pass",
+      "resources": 11,
+      "download": "pass",
+      "worksheet": "pass",
+      "video": {
+        "duration": 24.463633,
+        "width": 1440,
+        "height": 900,
+        "times": [
+          {
+            "requested": 1,
+            "actual": 1
+          },
+          {
+            "requested": 12.2318165,
+            "actual": 12.231816
+          },
+          {
+            "requested": 24.163633,
+            "actual": 24.163633
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "slug": "sir-policy-lab",
+      "images": "pass",
+      "resources": 11,
+      "download": "pass",
+      "worksheet": "pass",
+      "video": {
+        "duration": 24.536333,
+        "width": 1440,
+        "height": 900,
+        "times": [
+          {
+            "requested": 1,
+            "actual": 1
+          },
+          {
+            "requested": 12.2681665,
+            "actual": 12.268166
+          },
+          {
+            "requested": 24.236333,
+            "actual": 24.236333
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "slug": "campus-carbon",
+      "images": "pass",
+      "resources": 11,
+      "download": "pass",
+      "worksheet": "pass",
+      "video": {
+        "duration": 24.4508,
+        "width": 1440,
+        "height": 900,
+        "times": [
+          {
+            "requested": 1,
+            "actual": 1
+          },
+          {
+            "requested": 12.2254,
+            "actual": 12.2254
+          },
+          {
+            "requested": 24.1508,
+            "actual": 24.1508
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "slug": "microgrid-dispatch",
+      "images": "pass",
+      "resources": 11,
+      "download": "pass",
+      "worksheet": "pass",
+      "video": {
+        "duration": 24.5161,
+        "width": 1440,
+        "height": 900,
+        "times": [
+          {
+            "requested": 1,
+            "actual": 1
+          },
+          {
+            "requested": 12.25805,
+            "actual": 12.25805
+          },
+          {
+            "requested": 24.2161,
+            "actual": 24.2161
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "slug": "flood-risk-map",
+      "images": "pass",
+      "resources": 11,
+      "download": "pass",
+      "worksheet": "pass",
+      "video": {
+        "duration": 24.5571,
+        "width": 1440,
+        "height": 900,
+        "times": [
+          {
+            "requested": 1,
+            "actual": 1
+          },
+          {
+            "requested": 12.27855,
+            "actual": 12.27855
+          },
+          {
+            "requested": 24.257099999999998,
+            "actual": 24.257099
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "slug": "sorting-logistics",
+      "images": "pass",
+      "resources": 11,
+      "download": "pass",
+      "worksheet": "pass",
+      "video": {
+        "duration": 24.494133,
+        "width": 1440,
+        "height": 900,
+        "times": [
+          {
+            "requested": 1,
+            "actual": 1
+          },
+          {
+            "requested": 12.2470665,
+            "actual": 12.247066
+          },
+          {
+            "requested": 24.194133,
+            "actual": 24.194133
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "slug": "sound-synth",
+      "images": "pass",
+      "resources": 11,
+      "download": "pass",
+      "worksheet": "pass",
+      "video": {
+        "duration": 24.529633,
+        "width": 1440,
+        "height": 900,
+        "times": [
+          {
+            "requested": 1,
+            "actual": 1
+          },
+          {
+            "requested": 12.2648165,
+            "actual": 12.264816
+          },
+          {
+            "requested": 24.229633,
+            "actual": 24.229633
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "slug": "accessible-routing",
+      "images": "pass",
+      "resources": 11,
+      "download": "pass",
+      "worksheet": "pass",
+      "video": {
+        "duration": 24.5642,
+        "width": 1440,
+        "height": 900,
+        "times": [
+          {
+            "requested": 1,
+            "actual": 1
+          },
+          {
+            "requested": 12.2821,
+            "actual": 12.2821
+          },
+          {
+            "requested": 24.2642,
+            "actual": 24.2642
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "slug": "shop-cashflow",
+      "images": "pass",
+      "resources": 11,
+      "download": "pass",
+      "worksheet": "pass",
+      "video": {
+        "duration": 24.613367,
+        "width": 1440,
+        "height": 900,
+        "times": [
+          {
+            "requested": 1,
+            "actual": 1
+          },
+          {
+            "requested": 12.3066835,
+            "actual": 12.306683
+          },
+          {
+            "requested": 24.313367,
+            "actual": 24.313367
+          }
+        ],
+        "error": null
+      }
+    }
+  ],
+  "errors": [],
+  "recheckedAfterAssetUpdate": "shop-cashflow",
+  "status": "pass",
+  "missingRequests": []
+}

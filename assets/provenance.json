@@ -1,0 +1,74 @@
+{
+  "created": "2026-11-30",
+  "note": "Original raster illustrations generated for this project. Mechanical crop, resize and layout packaging; no third-party art copied.",
+  "assets": [
+    {
+      "slug": "pi-double-evidence",
+      "source": "exec-1cb40a25-40ff-46d9-bcc8-cb39e7c5ba98.png",
+      "prompt": "Use case: scientific-educational. Original C4D-style tactile miniature teaching objects for a Scratch mathematics lab. A SQUARE transparent sprite atlas, precisely 2 columns by 2 rows, four equally sized cells, each object isolated, centered, completely contained with at least 12% clear margins. Genuine transparent alpha background, no checkerboard or scenery. Consistent isometric orthographic view from above at 30 degrees, soft upper-left studio light, warm ivory polymer, muted olive green and brass yellow accents, delicate dark navy contour lines, soft contact shadow close to each object. Friendly tangible engineering teaching kit, refined Cinema4D clay rendering, no neon, no robots, no gradients behind objects. Top-left: a thick mint-green circular wooden disk on a tiny cream measuring stand. Top-right: an ivory coiled measuring tape with a small portion unrolled. Bottom-left: a shallow square cream experiment tray containing a circular green inset and a few small amber beads. Bottom-right: a stack of thin green regular polygon plates, triangle and hexagon and many-sided polygon, clearly beveled edges. No text, no letters, no numerical labels, no brand, no watermarks. Keep the four items separate so they can be cropped and programmed independently.",
+      "method": "Built-in image_gen; transparent_background:true"
+    },
+    {
+      "slug": "projectile-rescue",
+      "source": "exec-48b393c4-4ca5-4449-9176-8da70e656f07.png",
+      "prompt": "Original C4D miniature educational experiment kit. SQUARE transparent 2x2 sprite atlas, exactly four objects each centered within its own equal quadrant, no overlaps, 15% clear margin. Isometric orthographic view 30 degrees above, warm ivory tactile polymer with muted sage olive green and brass yellow accents, thin navy edges, soft upper-left studio light, delicate attached contact shadow. Premium tangible tabletop engineering toy, same material language across four objects. No backdrop, no ground plane, genuine transparent alpha. No text, letters, digits, brand, watermark, robot, neon. Physics rescue kit: TOP LEFT compact spring-driven ivory and olive toy catapult launcher with a tilted barrel on broad base; TOP RIGHT small rounded cream rescue supply capsule with a brass hatch and tiny olive fins, no cross symbol; BOTTOM LEFT circular sage landing target platform with brass center; BOTTOM RIGHT brass wind vane with olive arrow mounted on a short cream pedestal. Every item fully contained and visually separate.",
+      "method": "Built-in image_gen; transparent_background:true"
+    },
+    {
+      "slug": "sir-policy-lab",
+      "source": "exec-8a32dfbc-0116-43b3-81b3-3492cda3c32b.png",
+      "prompt": "Original C4D miniature educational experiment kit. SQUARE transparent 2x2 sprite atlas, exactly four objects each centered within its own equal quadrant, no overlaps, 15% clear margin. Isometric orthographic view 30 degrees above, warm ivory tactile polymer with muted sage olive green and brass yellow accents, thin navy edges, soft upper-left studio light, delicate attached contact shadow. Premium tangible tabletop engineering toy, same material language across four objects. No backdrop, no ground plane, genuine transparent alpha. No text, letters, digits, brand, watermark, robot, neon. School population modeling kit: TOP LEFT small ivory school building with olive pitched roof and two classroom windows, a blank brass sign above door; TOP RIGHT one warm cream family house with olive roof and small garden; BOTTOM LEFT miniature cream clinic with sage roof and a simple brass plus shaped medical icon, no lettering; BOTTOM RIGHT a cream and sage checkpoint gate with an articulated brass barrier arm across an olive rectangular base. Four distinct miniature buildings/devices only, no people.",
+      "method": "Built-in image_gen; transparent_background:true"
+    },
+    {
+      "slug": "campus-carbon",
+      "source": "exec-9992d3c3-d481-496e-baa2-b358bcbd8874.png",
+      "prompt": "Original C4D miniature educational experiment kit. SQUARE transparent 2x2 sprite atlas, exactly four objects each centered within its own equal quadrant, no overlaps, 15% clear margin. Isometric orthographic view 30 degrees above, warm ivory tactile polymer with muted sage olive green and brass yellow accents, thin navy edges, soft upper-left studio light, delicate attached contact shadow. Premium tangible tabletop engineering toy, same material language across four objects. No backdrop, no ground plane, genuine transparent alpha. No text, letters, digits, brand, watermark, robot, neon. Campus carbon accounting kit: TOP LEFT adorable but realistic short ivory electric city bus with sage roof, brass door outline and dark navy windows; TOP RIGHT miniature olive bicycle with ivory wheels and brass handlebar, standing upright on tiny support; BOTTOM LEFT a single stylized sage broadleaf tree with rounded layered canopy on small cream soil tile; BOTTOM RIGHT a cream electricity meter on short olive plinth, circular brass-edged gauge with a plain needle and unmarked dial. Four distinct objects.",
+      "method": "Built-in image_gen; transparent_background:true"
+    },
+    {
+      "slug": "microgrid-dispatch",
+      "source": "exec-29e9d44c-7190-4b70-9684-a135437e2a61.png",
+      "prompt": "Original C4D miniature educational experiment kit. SQUARE transparent 2x2 sprite atlas, exactly four objects each centered within its own equal quadrant, no overlaps, 15% clear margin. Isometric orthographic view 30 degrees above, warm ivory tactile polymer with muted sage olive green and brass yellow accents, thin navy edges, soft upper-left studio light, delicate attached contact shadow. Premium tangible tabletop engineering toy, same material language across four objects. No backdrop, no ground plane, genuine transparent alpha. No text, letters, digits, brand, watermark, robot, neon. Renewable microgrid kit: TOP LEFT compact cream house with sage roof and brass window frame; TOP RIGHT a single tilted miniature solar panel with dark desaturated blue-green cells and ivory frame on a sage stand; BOTTOM LEFT a chunky upright cream rechargeable battery with two brass terminals on top and a broad sage inset panel, no symbols or text; BOTTOM RIGHT small ivory and brass electricity transmission pylon on sage square base, simple clearly readable engineering structure. Four isolated objects.",
+      "method": "Built-in image_gen; transparent_background:true"
+    },
+    {
+      "slug": "shop-cashflow",
+      "source": "exec-35d86c4c-5f57-496f-b92c-3388b83385d9.png",
+      "prompt": "Original C4D miniature educational experiment kit. SQUARE transparent 2x2 sprite atlas, exactly four objects each centered within its own equal quadrant, no overlaps, 15% clear margin. Isometric orthographic view 30 degrees above, warm ivory tactile polymer with muted sage olive green and brass yellow accents, thin navy edges, soft upper-left studio light, delicate attached contact shadow. Premium tangible tabletop engineering toy, same material language across four objects. No backdrop, no ground plane, genuine transparent alpha. No text, letters, digits, brand, watermark, robot, neon. School shop financial literacy kit: TOP LEFT little cream storefront with olive and ivory striped awning, brass-framed window, empty sign; TOP RIGHT a tidy open sage storage crate containing three cream rectangular merchandise packages; BOTTOM LEFT a miniature ivory mechanical cash register with sage drawer, brass keys and a completely blank small dark display; BOTTOM RIGHT an open thick ivory accounting ledger with olive cover, fine empty ruled navy lines and a brass pencil laid along edge, absolutely no words or numbers. Four separate objects.",
+      "method": "Built-in image_gen; transparent_background:true",
+      "edits": [
+        {
+          "source": "exec-02c32631-8759-4c0c-8e45-54cb6380f2e2.png",
+          "target": "object-2.png",
+          "method": "Built-in image_gen edit with source reference and transparent alpha",
+          "purpose": "Remove disconnected adjacent-object fragment and retain isolated cash register"
+        }
+      ]
+    },
+    {
+      "slug": "flood-risk-map",
+      "source": "exec-09d9d0ad-8d15-4ada-bc58-a0df6100cf17.png",
+      "prompt": "Original C4D miniature educational experiment kit. SQUARE transparent 2x2 sprite atlas, exactly four objects each centered within its own equal quadrant, no overlaps, 15% clear margin. Isometric orthographic view 30 degrees above, warm ivory tactile polymer with muted sage olive green and brass yellow accents, thin navy edges, soft upper-left studio light, delicate attached contact shadow. Premium tangible tabletop engineering toy, same material language across four objects. No backdrop, no ground plane, genuine transparent alpha. No text, letters, digits, brand, watermark, robot, neon. Geography stormwater learning kit: TOP LEFT a miniature sage mountain watershed terrain tile with ivory contour terraces and one narrow muted blue stream down its center; TOP RIGHT a tiny ivory house with sage roof elevated on a square cream foundation; BOTTOM LEFT a compact cream curved dam holding a small muted teal reservoir on a green rectangular terrain base, brass spillway gate; BOTTOM RIGHT a miniature permeable rain garden tile with three olive trees and visible layered cream/sand soil cross-section at front, a small brass drainage tube. Four separate contained diorama objects.",
+      "method": "Built-in image_gen; transparent_background:true"
+    },
+    {
+      "slug": "sorting-logistics",
+      "source": "exec-cd7dc77b-63d6-48a7-ba58-3be5145e7009.png",
+      "prompt": "Original C4D miniature educational experiment kit. SQUARE transparent 2x2 sprite atlas, exactly four objects each centered within its own equal quadrant, no overlaps, 15% clear margin. Isometric orthographic view 30 degrees above, warm ivory tactile polymer with muted sage olive green and brass yellow accents, thin navy edges, soft upper-left studio light, delicate attached contact shadow. Premium tangible tabletop engineering toy, same material language across four objects. No backdrop, no ground plane, genuine transparent alpha. No text, letters, digits, brand, watermark, robot, neon. Computer science parcel sorting kit: TOP LEFT a short miniature conveyor belt, ivory metal frame, sage ridged belt, brass rollers and four small feet; TOP RIGHT one neatly wrapped cream cube parcel with olive strap and blank brass tag; BOTTOM LEFT an open olive sorting bin with ivory rim and a tiny blank brass front plate; BOTTOM RIGHT an ivory laboratory weighing scale with sage flat square tray and circular brass rim needle gauge, unnumbered. Exactly four single objects, no additional parcels on conveyor, no typography.",
+      "method": "Built-in image_gen; transparent_background:true"
+    },
+    {
+      "slug": "sound-synth",
+      "source": "exec-2de8c64a-d589-42cd-aa33-6a1402ff2b33.png",
+      "prompt": "Original C4D miniature educational experiment kit. SQUARE transparent 2x2 sprite atlas, exactly four objects each centered within its own equal quadrant, no overlaps, 15% clear margin. Isometric orthographic view 30 degrees above, warm ivory tactile polymer with muted sage olive green and brass yellow accents, thin navy edges, soft upper-left studio light, delicate attached contact shadow. Premium tangible tabletop engineering toy, same material language across four objects. No backdrop, no ground plane, genuine transparent alpha. No text, letters, digits, brand, watermark, robot, neon. Sound wave science kit: TOP LEFT brass tuning fork standing upright on an ivory resonator box with sage trim; TOP RIGHT small cream cube loudspeaker with one sage circular driver and brass rim; BOTTOM LEFT compact cream analog oscilloscope with sage screen showing one simple fine pale sinusoidal line, two brass knobs, no words or digits; BOTTOM RIGHT a large single brass frequency control knob on a tilted olive panel in an ivory housing, unmarked plain circular dial. Four separate scientific tabletop devices.",
+      "method": "Built-in image_gen; transparent_background:true"
+    },
+    {
+      "slug": "accessible-routing",
+      "source": "exec-4d95c217-53b0-4c77-912b-65c9cdb799e8.png",
+      "prompt": "Original C4D miniature educational experiment kit. SQUARE transparent 2x2 sprite atlas, exactly four objects each centered within its own equal quadrant, no overlaps, 15% clear margin. Isometric orthographic view 30 degrees above, warm ivory tactile polymer with muted sage olive green and brass yellow accents, thin navy edges, soft upper-left studio light, delicate attached contact shadow. Premium tangible tabletop engineering toy, same material language across four objects. No backdrop, no ground plane, genuine transparent alpha. No text, letters, digits, brand, watermark, robot, neon. Inclusive campus route planning kit: TOP LEFT a gently inclined cream accessibility ramp with sage surface and brass handrails on both sides, self-contained small model; TOP RIGHT a short five-step ivory staircase with olive treads and brass side handrail; BOTTOM LEFT a miniature cream public library pavilion with sage roof beside one rounded olive tree on a small oval park base; BOTTOM RIGHT a cream wayfinding post with two olive arrow signs and brass edges pointing different directions, all signs entirely blank. Four distinct objects, no text or disability symbols.",
+      "method": "Built-in image_gen; transparent_background:true"
+    }
+  ]
+}

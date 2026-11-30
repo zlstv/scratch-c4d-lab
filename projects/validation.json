@@ -1,0 +1,961 @@
+{
+  "method": "Actual Scratch blocks extracted from the packaged v5 teacher SB3 files run in scratch-vm. Only the Stage and hidden model sprite are used for numerical tests; control_wait, pen_* and motion_* are no-ops and turbo mode is enabled. All 20 packages are structurally audited separately. Costume rendering and video are not tested here.",
+  "scope": "Numerical model and intervention validation; not a visual or video test.",
+  "tests": [
+    {
+      "name": "20 packages: editable PNG assets, valid blocks, and no model answers in student starters",
+      "status": "pass",
+      "evidence": [
+        {
+          "slug": "pi-double-evidence",
+          "variant": "student",
+          "targets": 5,
+          "blocks": 38,
+          "assets": 9
+        },
+        {
+          "slug": "pi-double-evidence",
+          "variant": "teacher",
+          "targets": 6,
+          "blocks": 247,
+          "assets": 10
+        },
+        {
+          "slug": "projectile-rescue",
+          "variant": "student",
+          "targets": 5,
+          "blocks": 38,
+          "assets": 9
+        },
+        {
+          "slug": "projectile-rescue",
+          "variant": "teacher",
+          "targets": 6,
+          "blocks": 285,
+          "assets": 10
+        },
+        {
+          "slug": "sir-policy-lab",
+          "variant": "student",
+          "targets": 5,
+          "blocks": 38,
+          "assets": 9
+        },
+        {
+          "slug": "sir-policy-lab",
+          "variant": "teacher",
+          "targets": 6,
+          "blocks": 315,
+          "assets": 10
+        },
+        {
+          "slug": "campus-carbon",
+          "variant": "student",
+          "targets": 5,
+          "blocks": 38,
+          "assets": 9
+        },
+        {
+          "slug": "campus-carbon",
+          "variant": "teacher",
+          "targets": 6,
+          "blocks": 309,
+          "assets": 10
+        },
+        {
+          "slug": "microgrid-dispatch",
+          "variant": "student",
+          "targets": 5,
+          "blocks": 38,
+          "assets": 9
+        },
+        {
+          "slug": "microgrid-dispatch",
+          "variant": "teacher",
+          "targets": 6,
+          "blocks": 360,
+          "assets": 10
+        },
+        {
+          "slug": "shop-cashflow",
+          "variant": "student",
+          "targets": 5,
+          "blocks": 38,
+          "assets": 9
+        },
+        {
+          "slug": "shop-cashflow",
+          "variant": "teacher",
+          "targets": 6,
+          "blocks": 287,
+          "assets": 10
+        },
+        {
+          "slug": "flood-risk-map",
+          "variant": "student",
+          "targets": 5,
+          "blocks": 38,
+          "assets": 9
+        },
+        {
+          "slug": "flood-risk-map",
+          "variant": "teacher",
+          "targets": 6,
+          "blocks": 230,
+          "assets": 10
+        },
+        {
+          "slug": "sorting-logistics",
+          "variant": "student",
+          "targets": 5,
+          "blocks": 38,
+          "assets": 9
+        },
+        {
+          "slug": "sorting-logistics",
+          "variant": "teacher",
+          "targets": 6,
+          "blocks": 286,
+          "assets": 10
+        },
+        {
+          "slug": "sound-synth",
+          "variant": "student",
+          "targets": 5,
+          "blocks": 38,
+          "assets": 9
+        },
+        {
+          "slug": "sound-synth",
+          "variant": "teacher",
+          "targets": 6,
+          "blocks": 211,
+          "assets": 10
+        },
+        {
+          "slug": "accessible-routing",
+          "variant": "student",
+          "targets": 5,
+          "blocks": 38,
+          "assets": 9
+        },
+        {
+          "slug": "accessible-routing",
+          "variant": "teacher",
+          "targets": 6,
+          "blocks": 261,
+          "assets": 10
+        }
+      ]
+    },
+    {
+      "name": "input guards: lower/upper limits and integer coercion execute inside packaged teacher blocks",
+      "status": "pass",
+      "evidence": {
+        "clamped": {
+          "samples": 20,
+          "sides": 256
+        },
+        "integer": {
+          "samples": 25,
+          "sides": 8
+        }
+      }
+    },
+    {
+      "name": "pi: actual hit ratio, sequential records and polygon refinement",
+      "status": "pass",
+      "evidence": {
+        "baseline": {
+          "样本量": 80,
+          "多边形边数": 64,
+          "完成": "1",
+          "概率估计π": 2.8,
+          "周长估计π": 3.1403,
+          "概率法误差": 0.3416,
+          "有效样本": 80,
+          "边数": 64,
+          "投点数": 80,
+          "命中数": 56,
+          "随机x": 0.8795,
+          "随机y": 0.0145,
+          "圆角度": 360
+        },
+        "triangle": {
+          "样本量": 20,
+          "多边形边数": 3,
+          "完成": "1",
+          "概率估计π": 3,
+          "周长估计π": 2.5981,
+          "概率法误差": 0.1416,
+          "有效样本": 20,
+          "边数": 3,
+          "投点数": 20,
+          "命中数": 15,
+          "随机x": 0.656,
+          "随机y": 0.6721,
+          "圆角度": 360
+        },
+        "note": "No assertion that random error decreases every run."
+      }
+    },
+    {
+      "name": "projectile: analytic trajectory and speed intervention",
+      "status": "pass",
+      "evidence": {
+        "baseline": {
+          "初速度": 20,
+          "发射角": 45,
+          "水平风加速度": 0,
+          "目标距离": 40,
+          "完成": "1",
+          "落点距离": 40.82,
+          "最高高度": 10.2,
+          "落点误差": 0.82,
+          "有效速度": 20,
+          "有效角度": 45,
+          "有效风": 0,
+          "飞行时间": 2.886150127346939,
+          "时间": 2.886150127346939,
+          "步": 80,
+          "vx": 14.142135624000002,
+          "vy": 14.142135624000002,
+          "px": 40.816326532165284,
+          "py": 0,
+          "横比例": 4.782820888060533,
+          "纵比例": 15.178571428571429
+        },
+        "greaterSpeed": {
+          "初速度": 25,
+          "发射角": 45,
+          "水平风加速度": 0,
+          "目标距离": 40,
+          "完成": "1",
+          "落点距离": 63.78,
+          "最高高度": 15.94,
+          "落点误差": 23.78,
+          "有效速度": 25,
+          "有效角度": 45,
+          "有效风": 0,
+          "飞行时间": 3.607687659183673,
+          "时间": 3.607687659183673,
+          "步": 80,
+          "vx": 17.67766953,
+          "vy": 17.67766953,
+          "px": 63.77551020650824,
+          "py": 0,
+          "横比例": 3.087586641346211,
+          "纵比例": 10.035419126328218
+        }
+      }
+    },
+    {
+      "name": "SIR: population conservation, nonnegative states, effective isolation",
+      "status": "pass",
+      "evidence": {
+        "baseline": {
+          "人口": 100,
+          "接触率": 2,
+          "传播概率": 0.2,
+          "恢复天数": 6,
+          "隔离比例": 0.2,
+          "完成": "1",
+          "当前感染": 11.14,
+          "峰值感染": 11.14,
+          "累计感染": 26.87,
+          "N": 100,
+          "S": 73.13081495892008,
+          "I": 11.136609557727168,
+          "R": 15.73257548335276,
+          "beta": 0.32000000000000006,
+          "gamma": 0.16666666666666666,
+          "隔离": 0.2,
+          "接触": 2,
+          "概率": 0.2,
+          "恢复": 6,
+          "新增": 0.6460868959902689,
+          "康复": 0.45610968094508253,
+          "天数": 20,
+          "步": 80
+        },
+        "greaterIsolation": {
+          "人口": 100,
+          "接触率": 2,
+          "传播概率": 0.2,
+          "恢复天数": 6,
+          "隔离比例": 0.8,
+          "完成": "1",
+          "当前感染": 0.17,
+          "峰值感染": "1",
+          "累计感染": 1.75,
+          "N": 100,
+          "S": 98.25305884092172,
+          "I": 0.1692289535537582,
+          "R": 1.577712205524551,
+          "beta": 0.07999999999999999,
+          "gamma": 0.16666666666666666,
+          "隔离": 0.8,
+          "接触": 2,
+          "概率": 0.2,
+          "恢复": 6,
+          "新增": 0.00340042928159698,
+          "康复": 0.007209935837920052,
+          "天数": 20,
+          "步": 80
+        }
+      }
+    },
+    {
+      "name": "carbon: component accounting and walking intervention",
+      "status": "pass",
+      "evidence": {
+        "baseline": {
+          "公交通勤人数": 30,
+          "步行人数": 20,
+          "每日用电量": 100,
+          "餐饮份数": 100,
+          "完成": "1",
+          "总碳排": 265,
+          "较基准减排率": 29.33,
+          "通勤排放": 115,
+          "公交": 30,
+          "步行": 20,
+          "汽车": 50,
+          "电量": 100,
+          "餐数": 100,
+          "交通目标": 115,
+          "用电目标": 50,
+          "餐饮目标": 100,
+          "总目标": 265,
+          "进度": 100,
+          "用电排放": 50,
+          "餐饮排放": 100
+        },
+        "moreWalking": {
+          "公交通勤人数": 30,
+          "步行人数": 40,
+          "每日用电量": 100,
+          "餐饮份数": 100,
+          "完成": "1",
+          "总碳排": 225,
+          "较基准减排率": 40,
+          "通勤排放": 75,
+          "公交": 30,
+          "步行": 40,
+          "汽车": 30,
+          "电量": 100,
+          "餐数": 100,
+          "交通目标": 75,
+          "用电目标": 50,
+          "餐饮目标": 100,
+          "总目标": 225,
+          "进度": 100,
+          "用电排放": 50,
+          "餐饮排放": 100
+        }
+      }
+    },
+    {
+      "name": "microgrid: 24 real hourly records, capacity and energy bounds, strategy change",
+      "status": "pass",
+      "evidence": {
+        "baseline": {
+          "太阳能峰值": 6,
+          "基础负荷": 2,
+          "电池容量": 10,
+          "策略": 1,
+          "完成": "1",
+          "累计电费": 17.3,
+          "购电量": 22.9,
+          "电池余量": 0,
+          "峰值": 6,
+          "基础": 2,
+          "容量": 10,
+          "时刻": 23,
+          "太阳能发电": "0",
+          "负荷": 2,
+          "电价": "0.8",
+          "差额": -2,
+          "本时购电": 2,
+          "充电": "0",
+          "放电": 0,
+          "剩余容量": 0
+        },
+        "alternative": {
+          "太阳能峰值": 6,
+          "基础负荷": 2,
+          "电池容量": 10,
+          "策略": 2,
+          "完成": "1",
+          "累计电费": 21.3,
+          "购电量": 32.9,
+          "电池余量": 0,
+          "峰值": 6,
+          "基础": 2,
+          "容量": 10,
+          "时刻": 23,
+          "太阳能发电": "0",
+          "负荷": 2,
+          "电价": "0.8",
+          "差额": -2,
+          "本时购电": 2,
+          "充电": "0",
+          "放电": "0",
+          "剩余容量": 0
+        }
+      }
+    },
+    {
+      "name": "cashflow: accounting identity and profit/cash divergence",
+      "status": "pass",
+      "evidence": {
+        "baseline": {
+          "售价": 18,
+          "赊销比例": 0.35,
+          "补货目标": 60,
+          "完成": "1",
+          "日": 30,
+          "现金": 2887.600000000001,
+          "累计利润": 2320,
+          "应收款": 176.40000000000003,
+          "库存": 32,
+          "需求": 13,
+          "销量": 13,
+          "营业额": 234,
+          "进货量": 60,
+          "本日赊销": 81.89999999999999,
+          "回款": 0,
+          "前日现金": 2747.500000000001,
+          "前日利润": 2202,
+          "账面校验": 9.094947017729282e-13
+        },
+        "moreCredit": {
+          "售价": 18,
+          "赊销比例": 0.8,
+          "补货目标": 60,
+          "完成": "1",
+          "日": 30,
+          "现金": 2660.7999999999997,
+          "累计利润": 2320,
+          "应收款": 403.20000000000005,
+          "库存": 32,
+          "需求": 13,
+          "销量": 13,
+          "营业额": 234,
+          "进货量": 60,
+          "本日赊销": 187.20000000000002,
+          "回款": 0,
+          "前日现金": 2625.9999999999995,
+          "前日利润": 2202,
+          "账面校验": 0
+        }
+      }
+    },
+    {
+      "name": "flood: rain/runoff equation, reservoir bounds and infiltration intervention",
+      "status": "pass",
+      "evidence": {
+        "baseline": {
+          "雨峰mm每时": 35,
+          "入渗mm每时": 12,
+          "排水立方每时": 450,
+          "预警水位": 3000,
+          "完成": "1",
+          "步": 48,
+          "时刻": 12,
+          "降雨强度": 0,
+          "本步径流": "0",
+          "蓄水量": 6435.518089620001,
+          "累计径流": 11142.99857544,
+          "超警小时": 6.75,
+          "峰值蓄水": 7240.5376038,
+          "溢流量": "0",
+          "旧水量": 6548.018089620001
+        },
+        "moreInfiltration": {
+          "雨峰mm每时": 35,
+          "入渗mm每时": 24,
+          "排水立方每时": 450,
+          "预警水位": 3000,
+          "完成": "1",
+          "步": 48,
+          "时刻": 12,
+          "降雨强度": 0,
+          "本步径流": "0",
+          "蓄水量": "0",
+          "累计径流": 3614.8891358600004,
+          "超警小时": "0",
+          "峰值蓄水": 1225.1117780400002,
+          "溢流量": "0",
+          "旧水量": "0"
+        },
+        "noRain": {
+          "雨峰mm每时": 0,
+          "入渗mm每时": 12,
+          "排水立方每时": 450,
+          "预警水位": 3000,
+          "完成": "1",
+          "步": 48,
+          "时刻": 12,
+          "降雨强度": 0,
+          "本步径流": "0",
+          "蓄水量": "0",
+          "累计径流": 0,
+          "超警小时": "0",
+          "峰值蓄水": "0",
+          "溢流量": "0",
+          "旧水量": "0"
+        }
+      }
+    },
+    {
+      "name": "sorting: two actual algorithms, sorted permutation and comparison counters",
+      "status": "pass",
+      "evidence": {
+        "bubble": {
+          "算法1冒泡2选择": 1,
+          "完成": "1",
+          "i": 9,
+          "j": 9,
+          "k": 10,
+          "最小位置": 0,
+          "临时值": "6",
+          "比较次数": 36,
+          "交换次数": 20,
+          "已排好": "1"
+        },
+        "selection": {
+          "算法1冒泡2选择": 2,
+          "完成": "1",
+          "i": 9,
+          "j": 9,
+          "k": 10,
+          "最小位置": 8,
+          "临时值": "38",
+          "比较次数": 36,
+          "交换次数": 6,
+          "已排好": "1"
+        },
+        "sorted": [
+          "3",
+          "6",
+          "12",
+          "19",
+          "24",
+          "27",
+          "32",
+          "38",
+          "44"
+        ]
+      }
+    },
+    {
+      "name": "sound: true sinusoidal samples, RMS, envelope and frequency intervention",
+      "status": "pass",
+      "evidence": {
+        "baseline": {
+          "频率A": 440,
+          "频率B": 442,
+          "完成": "1",
+          "波形采样数": 120,
+          "拍频Hz": 2,
+          "合成振幅": -0.7463061524,
+          "包络": 1,
+          "旧振幅": -0.7463061524,
+          "旧包络": 1,
+          "平方和": 58.85684949442851,
+          "均方根振幅": 0.7003383080960974
+        },
+        "changedFrequency": {
+          "频率A": 440,
+          "频率B": 445,
+          "完成": "1",
+          "波形采样数": 120,
+          "拍频Hz": 5,
+          "合成振幅": -0.7694208843,
+          "包络": 1,
+          "旧振幅": -0.7694208843,
+          "旧包络": 1,
+          "平方和": 52.927598204461326,
+          "均方根振幅": 0.664125980797703
+        },
+        "note": "No audio synthesis tested."
+      }
+    },
+    {
+      "name": "routing: constrained weighted optimum across three candidate routes",
+      "status": "pass",
+      "evidence": {
+        "baseline": {
+          "距离权重": 1,
+          "时间权重": 25,
+          "坡度权重": 80,
+          "轮椅约束": 1,
+          "完成": "1",
+          "路线号": 3,
+          "最优路线": 3,
+          "路程米": 960,
+          "代价分": 1210,
+          "用时分钟": 10,
+          "本路线代价": 1210,
+          "步": 4,
+          "索引": 12,
+          "节点": 6,
+          "不可达": "0"
+        },
+        "noSlopePenalty": {
+          "距离权重": 1,
+          "时间权重": 25,
+          "坡度权重": 0,
+          "轮椅约束": 1,
+          "完成": "1",
+          "路线号": 3,
+          "最优路线": 2,
+          "路程米": 820,
+          "代价分": 1120,
+          "用时分钟": 12,
+          "本路线代价": 1210,
+          "步": 4,
+          "索引": 8,
+          "节点": 6,
+          "不可达": "0"
+        },
+        "noWheelchairConstraint": {
+          "距离权重": 1,
+          "时间权重": 25,
+          "坡度权重": 0,
+          "轮椅约束": 0,
+          "完成": "1",
+          "路线号": 3,
+          "最优路线": 1,
+          "路程米": 600,
+          "代价分": 800,
+          "用时分钟": 8,
+          "本路线代价": 1210,
+          "步": 4,
+          "索引": 4,
+          "节点": 0,
+          "不可达": "0"
+        },
+        "note": "Optimal only among three preset candidates, not whole-graph Dijkstra."
+      }
+    }
+  ],
+  "passed": 12,
+  "failed": 0,
+  "runs": [
+    {
+      "caseId": "pi-double-evidence{\"样本量\":3,\"多边形边数\":9999}",
+      "blockCount": 174,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "pi-double-evidence{\"样本量\":25.8,\"多边形边数\":8.9}",
+      "blockCount": 174,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "pi-double-evidence{}",
+      "blockCount": 174,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "pi-double-evidence{\"样本量\":20,\"多边形边数\":3}",
+      "blockCount": 174,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "projectile-rescue{}",
+      "blockCount": 212,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "projectile-rescue{\"初速度\":25}",
+      "blockCount": 212,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "sir-policy-lab{}",
+      "blockCount": 242,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "sir-policy-lab{\"隔离比例\":0.8}",
+      "blockCount": 242,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "campus-carbon{}",
+      "blockCount": 236,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "campus-carbon{\"步行人数\":40}",
+      "blockCount": 236,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "microgrid-dispatch{}",
+      "blockCount": 287,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "microgrid-dispatch{\"策略\":2}",
+      "blockCount": 287,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "shop-cashflow{}",
+      "blockCount": 214,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenSizeTo",
+        "pen_setPenColorToColor",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "shop-cashflow{\"赊销比例\":0.8}",
+      "blockCount": 214,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenSizeTo",
+        "pen_setPenColorToColor",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "flood-risk-map{}",
+      "blockCount": 157,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenSizeTo",
+        "pen_setPenColorToColor",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "flood-risk-map{\"入渗mm每时\":24}",
+      "blockCount": 157,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenSizeTo",
+        "pen_setPenColorToColor",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "flood-risk-map{\"雨峰mm每时\":0}",
+      "blockCount": 157,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenSizeTo",
+        "pen_setPenColorToColor",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "sorting-logistics{}",
+      "blockCount": 213,
+      "bypassedPrimitives": [
+        "control_wait",
+        "pen_clear",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "pen_penUp",
+        "motion_gotoxy",
+        "pen_penDown"
+      ]
+    },
+    {
+      "caseId": "sorting-logistics{\"算法1冒泡2选择\":2}",
+      "blockCount": 213,
+      "bypassedPrimitives": [
+        "control_wait",
+        "pen_clear",
+        "pen_setPenColorToColor",
+        "pen_setPenSizeTo",
+        "pen_penUp",
+        "motion_gotoxy",
+        "pen_penDown"
+      ]
+    },
+    {
+      "caseId": "sound-synth{}",
+      "blockCount": 138,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenSizeTo",
+        "pen_setPenColorToColor",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "sound-synth{\"频率B\":445}",
+      "blockCount": 138,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenSizeTo",
+        "pen_setPenColorToColor",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "accessible-routing{}",
+      "blockCount": 188,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenSizeTo",
+        "pen_setPenColorToColor",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "accessible-routing{\"坡度权重\":0}",
+      "blockCount": 188,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenSizeTo",
+        "pen_setPenColorToColor",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    },
+    {
+      "caseId": "accessible-routing{\"坡度权重\":0,\"轮椅约束\":0}",
+      "blockCount": 188,
+      "bypassedPrimitives": [
+        "pen_clear",
+        "pen_penUp",
+        "pen_setPenSizeTo",
+        "pen_setPenColorToColor",
+        "motion_gotoxy",
+        "pen_penDown",
+        "control_wait"
+      ]
+    }
+  ],
+  "status": "passed"
+}

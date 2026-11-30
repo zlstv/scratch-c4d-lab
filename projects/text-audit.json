@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "method": "Read all 20 actual SB3 archives and scan role names, comments, public/global variable and list names, and costume names for old robot/neon/dark-theme terminology.",
+  "results": [
+    {
+      "file": "student/accessible-routing.sb3",
+      "checkedFields": 42,
+      "hits": []
+    },
+    {
+      "file": "student/campus-carbon.sb3",
+      "checkedFields": 35,
+      "hits": []
+    },
+    {
+      "file": "student/flood-risk-map.sb3",
+      "checkedFields": 36,
+      "hits": []
+    },
+    {
+      "file": "student/microgrid-dispatch.sb3",
+      "checkedFields": 35,
+      "hits": []
+    },
+    {
+      "file": "student/pi-double-evidence.sb3",
+      "checkedFields": 33,
+      "hits": []
+    },
+    {
+      "file": "student/projectile-rescue.sb3",
+      "checkedFields": 35,
+      "hits": []
+    },
+    {
+      "file": "student/shop-cashflow.sb3",
+      "checkedFields": 37,
+      "hits": []
+    },
+    {
+      "file": "student/sir-policy-lab.sb3",
+      "checkedFields": 36,
+      "hits": []
+    },
+    {
+      "file": "student/sorting-logistics.sb3",
+      "checkedFields": 32,
+      "hits": []
+    },
+    {
+      "file": "student/sound-synth.sb3",
+      "checkedFields": 34,
+      "hits": []
+    },
+    {
+      "file": "teacher/accessible-routing.sb3",
+      "checkedFields": 55,
+      "hits": []
+    },
+    {
+      "file": "teacher/campus-carbon.sb3",
+      "checkedFields": 53,
+      "hits": []
+    },
+    {
+      "file": "teacher/flood-risk-map.sb3",
+      "checkedFields": 49,
+      "hits": []
+    },
+    {
+      "file": "teacher/microgrid-dispatch.sb3",
+      "checkedFields": 53,
+      "hits": []
+    },
+    {
+      "file": "teacher/pi-double-evidence.sb3",
+      "checkedFields": 46,
+      "hits": []
+    },
+    {
+      "file": "teacher/projectile-rescue.sb3",
+      "checkedFields": 53,
+      "hits": []
+    },
+    {
+      "file": "teacher/shop-cashflow.sb3",
+      "checkedFields": 54,
+      "hits": []
+    },
+    {
+      "file": "teacher/sir-policy-lab.sb3",
+      "checkedFields": 56,
+      "hits": []
+    },
+    {
+      "file": "teacher/sorting-logistics.sb3",
+      "checkedFields": 43,
+      "hits": []
+    },
+    {
+      "file": "teacher/sound-synth.sb3",
+      "checkedFields": 45,
+      "hits": []
+    }
+  ]
+}

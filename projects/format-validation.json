@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "method": "Official scratch-parser on complete SB3 archive; costume MD5 and eight-frame scaffold checks.",
+  "passed": 20,
+  "failed": 0,
+  "results": [
+    {
+      "file": "student/accessible-routing.sb3",
+      "bytes": 1194869,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "student/campus-carbon.sb3",
+      "bytes": 1591405,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "student/flood-risk-map.sb3",
+      "bytes": 1299020,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "student/microgrid-dispatch.sb3",
+      "bytes": 1072765,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "student/pi-double-evidence.sb3",
+      "bytes": 1223301,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "student/projectile-rescue.sb3",
+      "bytes": 1077753,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "student/shop-cashflow.sb3",
+      "bytes": 1451408,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "student/sir-policy-lab.sb3",
+      "bytes": 1300419,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "student/sorting-logistics.sb3",
+      "bytes": 1220811,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "student/sound-synth.sb3",
+      "bytes": 997846,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "teacher/accessible-routing.sb3",
+      "bytes": 1352875,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "teacher/campus-carbon.sb3",
+      "bytes": 1803145,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "teacher/flood-risk-map.sb3",
+      "bytes": 1460679,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "teacher/microgrid-dispatch.sb3",
+      "bytes": 1218376,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "teacher/pi-double-evidence.sb3",
+      "bytes": 1381163,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "teacher/projectile-rescue.sb3",
+      "bytes": 1221699,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "teacher/shop-cashflow.sb3",
+      "bytes": 1651537,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "teacher/sir-policy-lab.sb3",
+      "bytes": 1477570,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "teacher/sorting-logistics.sb3",
+      "bytes": 1380237,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    },
+    {
+      "file": "teacher/sound-synth.sb3",
+      "bytes": 1109100,
+      "officialScratchParser": "pass",
+      "assetChecksums": "pass",
+      "animationFrames": 8
+    }
+  ]
+}

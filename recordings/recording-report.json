@@ -1,0 +1,911 @@
+{
+  "source": "Actual Scratch VM + Scratch Render canvas; no desktop recording",
+  "errors": [],
+  "recordings": [
+    {
+      "slug": "accessible-routing",
+      "file": "accessible-routing.mp4",
+      "durationTarget": 24,
+      "mime": "video/mp4;codecs=avc1.42001E",
+      "playback": {
+        "width": 1440,
+        "height": 900,
+        "duration": 24.5642,
+        "readyState": 4,
+        "decoded": [
+          {
+            "target": 1,
+            "time": 1,
+            "readyState": 4,
+            "checksum": 32891752,
+            "withinTolerance": true
+          },
+          {
+            "target": 12.2821,
+            "time": 12.2821,
+            "readyState": 4,
+            "checksum": 32744774,
+            "withinTolerance": true
+          },
+          {
+            "target": 24.2642,
+            "time": 24.2642,
+            "readyState": 4,
+            "checksum": 32744774,
+            "withinTolerance": true
+          }
+        ],
+        "source": "Blob URL with exact seek and decoded-pixel checks"
+      },
+      "sliderVerified": {
+        "before": 1,
+        "after": 2.85,
+        "changed": true
+      },
+      "completed": true,
+      "normalized": true,
+      "bytes": 748563,
+      "stats": {
+        "targets": [
+          {
+            "name": "Stage",
+            "isStage": true
+          },
+          {
+            "name": "学科模型与画笔",
+            "isStage": false
+          },
+          {
+            "name": "01 坡道",
+            "isStage": false
+          },
+          {
+            "name": "02 阶梯",
+            "isStage": false
+          },
+          {
+            "name": "03 公园建筑",
+            "isStage": false
+          },
+          {
+            "name": "04 路线标牌",
+            "isStage": false
+          }
+        ],
+        "vars": {
+          "距离权重": 1,
+          "时间权重": 25,
+          "坡度权重": 80,
+          "轮椅约束": 1,
+          "完成": "1",
+          "路线号": 3,
+          "最优路线": 3,
+          "路程米": 960,
+          "代价分": 1210,
+          "用时分钟": 10,
+          "本路线代价": 1210,
+          "步": 4,
+          "索引": 12,
+          "节点": 6,
+          "不可达": "0"
+        }
+      }
+    },
+    {
+      "slug": "campus-carbon",
+      "file": "campus-carbon.mp4",
+      "durationTarget": 24,
+      "mime": "video/mp4;codecs=avc1.42001E",
+      "playback": {
+        "width": 1440,
+        "height": 900,
+        "duration": 24.4508,
+        "readyState": 4,
+        "decoded": [
+          {
+            "target": 1,
+            "time": 1,
+            "readyState": 4,
+            "checksum": 32806321,
+            "withinTolerance": true
+          },
+          {
+            "target": 12.2254,
+            "time": 12.2254,
+            "readyState": 4,
+            "checksum": 32564525,
+            "withinTolerance": true
+          },
+          {
+            "target": 24.1508,
+            "time": 24.1508,
+            "readyState": 4,
+            "checksum": 32564525,
+            "withinTolerance": true
+          }
+        ],
+        "source": "Blob URL with exact seek and decoded-pixel checks"
+      },
+      "sliderVerified": {
+        "before": 30,
+        "after": 95,
+        "changed": true
+      },
+      "completed": true,
+      "normalized": true,
+      "bytes": 876907,
+      "stats": {
+        "targets": [
+          {
+            "name": "Stage",
+            "isStage": true
+          },
+          {
+            "name": "学科模型与画笔",
+            "isStage": false
+          },
+          {
+            "name": "01 公交",
+            "isStage": false
+          },
+          {
+            "name": "02 自行车",
+            "isStage": false
+          },
+          {
+            "name": "03 树",
+            "isStage": false
+          },
+          {
+            "name": "04 电表",
+            "isStage": false
+          }
+        ],
+        "vars": {
+          "公交通勤人数": 30,
+          "步行人数": 20,
+          "每日用电量": 100,
+          "餐饮份数": 100,
+          "完成": "1",
+          "总碳排": 265,
+          "较基准减排率": 29.33,
+          "通勤排放": 115,
+          "公交": 30,
+          "步行": 20,
+          "汽车": 50,
+          "电量": 100,
+          "餐数": 100,
+          "交通目标": 115,
+          "用电目标": 50,
+          "餐饮目标": 100,
+          "总目标": 265,
+          "进度": 100,
+          "用电排放": 50,
+          "餐饮排放": 100
+        }
+      }
+    },
+    {
+      "slug": "flood-risk-map",
+      "file": "flood-risk-map.mp4",
+      "durationTarget": 24,
+      "mime": "video/mp4;codecs=avc1.42001E",
+      "playback": {
+        "width": 1440,
+        "height": 900,
+        "duration": 24.5571,
+        "readyState": 4,
+        "decoded": [
+          {
+            "target": 1,
+            "time": 1,
+            "readyState": 4,
+            "checksum": 32746767,
+            "withinTolerance": true
+          },
+          {
+            "target": 12.27855,
+            "time": 12.27855,
+            "readyState": 4,
+            "checksum": 32650291,
+            "withinTolerance": true
+          },
+          {
+            "target": 24.257099999999998,
+            "time": 24.257099,
+            "readyState": 4,
+            "checksum": 32650291,
+            "withinTolerance": true
+          }
+        ],
+        "source": "Blob URL with exact seek and decoded-pixel checks"
+      },
+      "sliderVerified": {
+        "before": 35,
+        "after": 2.5,
+        "changed": true
+      },
+      "completed": true,
+      "normalized": true,
+      "bytes": 901449,
+      "stats": {
+        "targets": [
+          {
+            "name": "Stage",
+            "isStage": true
+          },
+          {
+            "name": "学科模型与画笔",
+            "isStage": false
+          },
+          {
+            "name": "01 流域山地",
+            "isStage": false
+          },
+          {
+            "name": "02 房屋",
+            "isStage": false
+          },
+          {
+            "name": "03 水库坝",
+            "isStage": false
+          },
+          {
+            "name": "04 渗透树林",
+            "isStage": false
+          }
+        ],
+        "vars": {
+          "雨峰mm每时": 35,
+          "入渗mm每时": 12,
+          "排水立方每时": 450,
+          "预警水位": 3000,
+          "完成": "1",
+          "步": 48,
+          "时刻": 12,
+          "降雨强度": 0,
+          "本步径流": "0",
+          "蓄水量": 6435.518089620001,
+          "累计径流": 11142.99857544,
+          "超警小时": 6.75,
+          "峰值蓄水": 7240.5376038,
+          "溢流量": "0",
+          "旧水量": 6548.018089620001
+        }
+      }
+    },
+    {
+      "slug": "microgrid-dispatch",
+      "file": "microgrid-dispatch.mp4",
+      "durationTarget": 24,
+      "mime": "video/mp4;codecs=avc1.42001E",
+      "playback": {
+        "width": 1440,
+        "height": 900,
+        "duration": 24.5161,
+        "readyState": 4,
+        "decoded": [
+          {
+            "target": 1,
+            "time": 1,
+            "readyState": 4,
+            "checksum": 32883016,
+            "withinTolerance": true
+          },
+          {
+            "target": 12.25805,
+            "time": 12.25805,
+            "readyState": 4,
+            "checksum": 32770676,
+            "withinTolerance": true
+          },
+          {
+            "target": 24.2161,
+            "time": 24.2161,
+            "readyState": 4,
+            "checksum": 32770673,
+            "withinTolerance": true
+          }
+        ],
+        "source": "Blob URL with exact seek and decoded-pixel checks"
+      },
+      "sliderVerified": {
+        "before": 6,
+        "after": 11.4,
+        "changed": true
+      },
+      "completed": true,
+      "normalized": true,
+      "bytes": 688967,
+      "stats": {
+        "targets": [
+          {
+            "name": "Stage",
+            "isStage": true
+          },
+          {
+            "name": "学科模型与画笔",
+            "isStage": false
+          },
+          {
+            "name": "01 房屋",
+            "isStage": false
+          },
+          {
+            "name": "02 太阳能板",
+            "isStage": false
+          },
+          {
+            "name": "03 电池",
+            "isStage": false
+          },
+          {
+            "name": "04 电塔",
+            "isStage": false
+          }
+        ],
+        "vars": {
+          "太阳能峰值": 6,
+          "基础负荷": 2,
+          "电池容量": 10,
+          "策略": 1,
+          "完成": "1",
+          "累计电费": 17.3,
+          "购电量": 22.9,
+          "电池余量": 0,
+          "峰值": 6,
+          "基础": 2,
+          "容量": 10,
+          "时刻": 23,
+          "太阳能发电": "0",
+          "负荷": 2,
+          "电价": "0.8",
+          "差额": -2,
+          "本时购电": 2,
+          "充电": "0",
+          "放电": 0,
+          "剩余容量": 0
+        }
+      }
+    },
+    {
+      "slug": "pi-double-evidence",
+      "file": "pi-double-evidence.mp4",
+      "durationTarget": 24,
+      "mime": "video/mp4;codecs=avc1.42001E",
+      "playback": {
+        "width": 1440,
+        "height": 900,
+        "duration": 24.523367,
+        "readyState": 4,
+        "decoded": [
+          {
+            "target": 1,
+            "time": 1,
+            "readyState": 4,
+            "checksum": 32799059,
+            "withinTolerance": true
+          },
+          {
+            "target": 12.2616835,
+            "time": 12.261683,
+            "readyState": 4,
+            "checksum": 32648805,
+            "withinTolerance": true
+          },
+          {
+            "target": 24.223367,
+            "time": 24.223367,
+            "readyState": 4,
+            "checksum": 32648165,
+            "withinTolerance": true
+          }
+        ],
+        "source": "Blob URL with exact seek and decoded-pixel checks"
+      },
+      "sliderVerified": {
+        "before": 80,
+        "after": 951,
+        "changed": true
+      },
+      "completed": true,
+      "normalized": true,
+      "bytes": 699046,
+      "stats": {
+        "targets": [
+          {
+            "name": "Stage",
+            "isStage": true
+          },
+          {
+            "name": "学科模型与画笔",
+            "isStage": false
+          },
+          {
+            "name": "01 圆盘",
+            "isStage": false
+          },
+          {
+            "name": "02 卷尺",
+            "isStage": false
+          },
+          {
+            "name": "03 概率实验盘",
+            "isStage": false
+          },
+          {
+            "name": "04 多边形片",
+            "isStage": false
+          }
+        ],
+        "vars": {
+          "样本量": 80,
+          "多边形边数": 64,
+          "完成": "1",
+          "概率估计π": 3.1,
+          "周长估计π": 3.1403,
+          "概率法误差": 0.0416,
+          "有效样本": 80,
+          "边数": 64,
+          "投点数": 80,
+          "命中数": 62,
+          "随机x": 0.239,
+          "随机y": 0.0562,
+          "圆角度": 360
+        }
+      }
+    },
+    {
+      "slug": "projectile-rescue",
+      "file": "projectile-rescue.mp4",
+      "durationTarget": 24,
+      "mime": "video/mp4;codecs=avc1.42001E",
+      "playback": {
+        "width": 1440,
+        "height": 900,
+        "duration": 24.463633,
+        "readyState": 4,
+        "decoded": [
+          {
+            "target": 1,
+            "time": 1,
+            "readyState": 4,
+            "checksum": 32856037,
+            "withinTolerance": true
+          },
+          {
+            "target": 12.2318165,
+            "time": 12.231816,
+            "readyState": 4,
+            "checksum": 32796628,
+            "withinTolerance": true
+          },
+          {
+            "target": 24.163633,
+            "time": 24.163633,
+            "readyState": 4,
+            "checksum": 32796628,
+            "withinTolerance": true
+          }
+        ],
+        "source": "Blob URL with exact seek and decoded-pixel checks"
+      },
+      "sliderVerified": {
+        "before": 20,
+        "after": 33.5,
+        "changed": true
+      },
+      "completed": true,
+      "normalized": true,
+      "bytes": 659089,
+      "stats": {
+        "targets": [
+          {
+            "name": "Stage",
+            "isStage": true
+          },
+          {
+            "name": "学科模型与画笔",
+            "isStage": false
+          },
+          {
+            "name": "01 发射器",
+            "isStage": false
+          },
+          {
+            "name": "02 救援胶囊",
+            "isStage": false
+          },
+          {
+            "name": "03 目标垫",
+            "isStage": false
+          },
+          {
+            "name": "04 风向标",
+            "isStage": false
+          }
+        ],
+        "vars": {
+          "初速度": 20,
+          "发射角": 45,
+          "水平风加速度": 0,
+          "目标距离": 40,
+          "完成": "1",
+          "落点距离": 40.82,
+          "最高高度": 10.2,
+          "落点误差": 0.82,
+          "有效速度": 20,
+          "有效角度": 45,
+          "有效风": 0,
+          "飞行时间": 2.886150127346939,
+          "时间": 2.886150127346939,
+          "步": 80,
+          "vx": 14.142135624000002,
+          "vy": 14.142135624000002,
+          "px": 40.816326532165284,
+          "py": 0,
+          "横比例": 4.782820888060533,
+          "纵比例": 15.178571428571429
+        }
+      }
+    },
+    {
+      "slug": "sir-policy-lab",
+      "file": "sir-policy-lab.mp4",
+      "durationTarget": 24,
+      "mime": "video/mp4;codecs=avc1.42001E",
+      "playback": {
+        "width": 1440,
+        "height": 900,
+        "duration": 24.536333,
+        "readyState": 4,
+        "decoded": [
+          {
+            "target": 1,
+            "time": 1,
+            "readyState": 4,
+            "checksum": 32795217,
+            "withinTolerance": true
+          },
+          {
+            "target": 12.2681665,
+            "time": 12.268166,
+            "readyState": 4,
+            "checksum": 32688270,
+            "withinTolerance": true
+          },
+          {
+            "target": 24.236333,
+            "time": 24.236333,
+            "readyState": 4,
+            "checksum": 32687956,
+            "withinTolerance": true
+          }
+        ],
+        "source": "Blob URL with exact seek and decoded-pixel checks"
+      },
+      "sliderVerified": {
+        "before": 100,
+        "after": 950,
+        "changed": true
+      },
+      "completed": true,
+      "normalized": true,
+      "bytes": 770509,
+      "stats": {
+        "targets": [
+          {
+            "name": "Stage",
+            "isStage": true
+          },
+          {
+            "name": "学科模型与画笔",
+            "isStage": false
+          },
+          {
+            "name": "01 校园",
+            "isStage": false
+          },
+          {
+            "name": "02 居民屋",
+            "isStage": false
+          },
+          {
+            "name": "03 诊所",
+            "isStage": false
+          },
+          {
+            "name": "04 隔离闸",
+            "isStage": false
+          }
+        ],
+        "vars": {
+          "人口": 100,
+          "接触率": 2,
+          "传播概率": 0.2,
+          "恢复天数": 6,
+          "隔离比例": 0.2,
+          "完成": "1",
+          "当前感染": 11.14,
+          "峰值感染": 11.14,
+          "累计感染": 26.87,
+          "N": 100,
+          "S": 73.13081495892008,
+          "I": 11.136609557727168,
+          "R": 15.73257548335276,
+          "beta": 0.32000000000000006,
+          "gamma": 0.16666666666666666,
+          "隔离": 0.2,
+          "接触": 2,
+          "概率": 0.2,
+          "恢复": 6,
+          "新增": 0.6460868959902689,
+          "康复": 0.45610968094508253,
+          "天数": 20,
+          "步": 80
+        }
+      }
+    },
+    {
+      "slug": "sorting-logistics",
+      "file": "sorting-logistics.mp4",
+      "durationTarget": 24,
+      "mime": "video/mp4;codecs=avc1.42001E",
+      "playback": {
+        "width": 1440,
+        "height": 900,
+        "duration": 24.494133,
+        "readyState": 4,
+        "decoded": [
+          {
+            "target": 1,
+            "time": 1,
+            "readyState": 4,
+            "checksum": 32474717,
+            "withinTolerance": true
+          },
+          {
+            "target": 12.2470665,
+            "time": 12.247066,
+            "readyState": 4,
+            "checksum": 32230983,
+            "withinTolerance": true
+          },
+          {
+            "target": 24.194133,
+            "time": 24.194133,
+            "readyState": 4,
+            "checksum": 32233412,
+            "withinTolerance": true
+          }
+        ],
+        "source": "Blob URL with exact seek and decoded-pixel checks"
+      },
+      "sliderVerified": {
+        "before": 1,
+        "after": 2,
+        "changed": true
+      },
+      "completed": true,
+      "normalized": true,
+      "bytes": 582595,
+      "stats": {
+        "targets": [
+          {
+            "name": "Stage",
+            "isStage": true
+          },
+          {
+            "name": "学科模型与画笔",
+            "isStage": false
+          },
+          {
+            "name": "01 传送带",
+            "isStage": false
+          },
+          {
+            "name": "02 包裹",
+            "isStage": false
+          },
+          {
+            "name": "03 分拣箱",
+            "isStage": false
+          },
+          {
+            "name": "04 秤",
+            "isStage": false
+          }
+        ],
+        "vars": {
+          "算法1冒泡2选择": 1,
+          "完成": "1",
+          "i": 9,
+          "j": 9,
+          "k": 10,
+          "最小位置": 0,
+          "临时值": "6",
+          "比较次数": 36,
+          "交换次数": 20,
+          "已排好": "1"
+        }
+      }
+    },
+    {
+      "slug": "sound-synth",
+      "file": "sound-synth.mp4",
+      "durationTarget": 24,
+      "mime": "video/mp4;codecs=avc1.42001E",
+      "playback": {
+        "width": 1440,
+        "height": 900,
+        "duration": 24.529633,
+        "readyState": 4,
+        "decoded": [
+          {
+            "target": 1,
+            "time": 1,
+            "readyState": 4,
+            "checksum": 32866048,
+            "withinTolerance": true
+          },
+          {
+            "target": 12.2648165,
+            "time": 12.264816,
+            "readyState": 4,
+            "checksum": 32558808,
+            "withinTolerance": true
+          },
+          {
+            "target": 24.229633,
+            "time": 24.229633,
+            "readyState": 4,
+            "checksum": 32558808,
+            "withinTolerance": true
+          }
+        ],
+        "source": "Blob URL with exact seek and decoded-pixel checks"
+      },
+      "sliderVerified": {
+        "before": 440,
+        "after": 476,
+        "changed": true
+      },
+      "completed": true,
+      "normalized": true,
+      "bytes": 908027,
+      "stats": {
+        "targets": [
+          {
+            "name": "Stage",
+            "isStage": true
+          },
+          {
+            "name": "学科模型与画笔",
+            "isStage": false
+          },
+          {
+            "name": "01 音叉",
+            "isStage": false
+          },
+          {
+            "name": "02 扬声器",
+            "isStage": false
+          },
+          {
+            "name": "03 示波器",
+            "isStage": false
+          },
+          {
+            "name": "04 波形旋钮",
+            "isStage": false
+          }
+        ],
+        "vars": {
+          "频率A": 440,
+          "频率B": 442,
+          "完成": "1",
+          "波形采样数": 120,
+          "拍频Hz": 2,
+          "合成振幅": -0.7463061524,
+          "包络": 1,
+          "旧振幅": -0.7463061524,
+          "旧包络": 1,
+          "平方和": 58.85684949442851,
+          "均方根振幅": 0.7003383080960974
+        }
+      }
+    },
+    {
+      "slug": "shop-cashflow",
+      "file": "shop-cashflow.mp4",
+      "durationTarget": 24,
+      "mime": "video/mp4;codecs=avc1.42001E",
+      "playback": {
+        "width": 1440,
+        "height": 900,
+        "duration": 24.613367,
+        "readyState": 4,
+        "decoded": [
+          {
+            "target": 1,
+            "time": 1,
+            "readyState": 4,
+            "checksum": 32852867,
+            "withinTolerance": true
+          },
+          {
+            "target": 12.3066835,
+            "time": 12.306683,
+            "readyState": 4,
+            "checksum": 32685388,
+            "withinTolerance": true
+          },
+          {
+            "target": 24.313367,
+            "time": 24.313367,
+            "readyState": 4,
+            "checksum": 32685388,
+            "withinTolerance": true
+          }
+        ],
+        "source": "Blob URL with exact seek and decoded-pixel checks"
+      },
+      "sliderVerified": {
+        "before": 18,
+        "after": 29,
+        "changed": true
+      },
+      "completed": true,
+      "normalized": true,
+      "bytes": 1095565,
+      "stats": {
+        "targets": [
+          {
+            "name": "Stage",
+            "isStage": true
+          },
+          {
+            "name": "学科模型与画笔",
+            "isStage": false
+          },
+          {
+            "name": "01 商店",
+            "isStage": false
+          },
+          {
+            "name": "02 库存箱",
+            "isStage": false
+          },
+          {
+            "name": "03 收银台",
+            "isStage": false
+          },
+          {
+            "name": "04 账本",
+            "isStage": false
+          }
+        ],
+        "vars": {
+          "售价": 18,
+          "赊销比例": 0.35,
+          "补货目标": 60,
+          "完成": "1",
+          "日": 30,
+          "现金": 2887.600000000001,
+          "累计利润": 2320,
+          "应收款": 176.40000000000003,
+          "库存": 32,
+          "需求": 13,
+          "销量": 13,
+          "营业额": 234,
+          "进货量": 60,
+          "本日赊销": 81.89999999999999,
+          "回款": 0,
+          "前日现金": 2747.500000000001,
+          "前日利润": 2202,
+          "账面校验": 9.094947017729282e-13
+        }
+      }
+    }
+  ]
+}
